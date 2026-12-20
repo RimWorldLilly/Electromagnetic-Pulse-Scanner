@@ -1,26 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <packageId>lilly.electromagneticpulsegenerator</packageId>
-  <name>Electromagnetic Pulse Scanner by lilly</name>
-  <author>lilly</author>
-  <url></url>
-  <description>
-  from https://steamcommunity.com/sharedfiles/filedetails/?id=3521567840
+  <name>Electromagnetic Pulse Scanner by Lilly</name>
+  <author>Lilly</author>
+  <url>https://github.com/RimWorldLilly/Electromagnetic-Pulse-Scanner</url>
+  <description>[한국어]
+맵 안에 숨겨진 광맥을 탐지하고 채굴할 수 있도록 전자기 펄스 스캐너 건물을 추가하는 모드입니다. 정착민이 직접 스캐너를 조작하거나 전력이 공급되는 동안 자동 탐색하게 할 수 있습니다. 발견한 광맥과 광맥까지 접근하는 채굴 통로를 지정할 수 있습니다.
 
-    [English]
-    Build an Electromagnetic Pulse Scanner to discover hidden ore deposits on your map. The powered scanner can be operated by a colonist or make progress automatically while powered. Revealed deposits can be designated for mining, including a corridor to reach them. Configure the average discovery interval and maximum guaranteed scan time in the mod settings.
+[주요 기능]
+• 전자기 펄스 스캐너: 전력을 사용하는 건물입니다. 정착민이 직접 조작하거나 전력이 공급되는 동안 자동으로 스캔합니다. 진행률 Gizmo로 스캔 진행을 확인할 수 있습니다.
+• 광맥 탐지: 탐색 결과를 지도에 공개하고 광맥 위치를 확인할 수 있습니다. 설정에 따라 발견 메시지를 표시하거나 끌 수 있습니다.
+• 자동 채굴 지정: 발견된 광맥의 채굴 가능한 자원 암석에 Mine 지정을 추가합니다. 광맥까지 통로가 필요한 경우 기존 채굴 지정 통로를 우선 고려하고, 새로 채굴해야 하는 암석 수가 적은 직선 경로를 선택합니다.
+• 탐색 주기 설정: 평균 발견 간격과 발견 보장 최대 시간을 각각 슬라이더 또는 틱 숫자로 입력할 수 있습니다.
+  - 최소 60틱(1초), 최대 600,000틱(게임 시간 10일).
+  - 평균 발견 간격 기본값은 0.5일입니다.
+  - 최대 보장 스캔 시간 기본값은 45,000틱(게임 시간 18시간)입니다.
+• Save Our Ship 2 선택 연동: 셔틀에 장착할 수 있는 수동 스캐너 업그레이드를 추가합니다. 별도의 전력 스캐너 건물 없이 셔틀 비행과 관련된 탐색을 지원하며, 자동 채굴 옵션을 별도로 사용할 수 있습니다.
 
-    Save Our Ship 2 support adds a passive scanner upgrade for shuttles, with an optional auto-mine toggle.
+[지원 버전 및 의존성]
+• About 메타데이터에서 RimWorld 1.6과 1.7을 지원합니다.
+• Save Our Ship 2 연동은 해당 모드가 설치된 경우에만 사용할 수 있으며, 필수 의존성은 아닙니다.
+• 광맥 탐지 설정과 발견 메시지 표시 설정은 게임의 모드 설정에 저장됩니다.
 
-    [한국어]
-    전자기 펄스 스캐너를 건설해 맵에 숨겨진 광맥을 찾아보세요. 전력 스캐너는 정착민이 직접 조작하거나 전력이 공급되는 동안 자동으로 스캔합니다. 발견한 광맥과 광맥까지 이어지는 채굴 통로를 채굴 지정할 수 있습니다. 모드 설정에서 평균 발견 간격과 최대 스캔 시간(보장 발견)을 조정할 수 있습니다.
+[English]
+Adds an Electromagnetic Pulse Scanner building that discovers hidden ore deposits on the current map. A colonist can operate the powered scanner, or it can scan automatically while powered. Revealed deposits can be designated for mining, including a practical mine-shaft route to reach them.
 
-    Save Our Ship 2 호환 기능으로 셔틀에 수동 스캐너 업그레이드를 추가하며, 자동 채굴 설정도 사용할 수 있습니다.
-  </description>
-  <supportedVersions>
-    <li>1.6</li>
-    <li>1.7</li>
-  </supportedVersions>
-  <loadAfter>
-    <li>kentington.saveourship2</li>
-  </loadAfter>
-<modVersion>1.0.27</modVersion></ModMetaData>
+[Features]
+• Powered scanner building with a scan-progress gizmo. It can be operated by a colonist or progress automatically while powered.
+• Ore discovery reveals hidden deposits on the map. Discovery messages can be enabled or disabled in settings.
+• Auto-mine designation marks mineable resource rocks in the revealed deposit. When access is needed, the route planner considers existing mining designations and chooses a straight route requiring the fewest additional mineable cells.
+• Configurable mean time between finds and maximum guaranteed scan time. Both values can be changed with a slider or direct tick input from 60 ticks (1 second) to 600,000 ticks (10 in-game days). Defaults are 0.5 days for the mean interval and 45,000 ticks (18 in-game hours) for the maximum scan time.
+• Optional Save Our Ship 2 support adds a passive scanner upgrade for shuttles, with a separate auto-mine option.
+
+The About metadata declares RimWorld 1.6 and 1.7 support. Save Our Ship 2 is an optional integration rather than a required dependency. Scanner timing and discovery-message settings are saved in Mod Settings.
+
+Original/reference Workshop item: https://steamcommunity.com/sharedfiles/filedetails/?id=3521567840
+
+More details &amp; source code: https://github.com/RimWorldLilly/Electromagnetic-Pulse-Scanner#readme</description>
+  <supportedVersions><li>1.6</li><li>1.7</li></supportedVersions>
+  <loadAfter><li>kentington.saveourship2</li></loadAfter>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.29</modVersion>
+</ModMetaData>
