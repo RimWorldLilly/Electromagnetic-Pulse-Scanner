@@ -4,6 +4,7 @@
   <name>Electromagnetic Pulse Scanner by Lilly</name>
   <author>Lilly</author>
   <url>https://github.com/RimWorldLilly/Electromagnetic-Pulse-Scanner</url>
+  <modIconPath>Lilly_64</modIconPath>
   <description>[한국어]
 맵 안에 숨겨진 광맥을 탐지하고 채굴할 수 있도록 전자기 펄스 스캐너 건물을 추가하는 모드입니다. 정착민이 직접 스캐너를 조작하거나 전력이 공급되는 동안 자동 탐색하게 할 수 있습니다. 발견한 광맥과 광맥까지 접근하는 채굴 통로를 지정할 수 있습니다.
 
@@ -39,5 +40,5 @@ Original/reference Workshop item: https://steamcommunity.com/sharedfiles/filedet
 More details &amp; source code: https://github.com/RimWorldLilly/Electromagnetic-Pulse-Scanner#readme</description>
   <supportedVersions><li>1.6</li><li>1.7</li></supportedVersions>
   <loadAfter><li>kentington.saveourship2</li></loadAfter>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.29</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.30</modVersion>
 </ModMetaData>
