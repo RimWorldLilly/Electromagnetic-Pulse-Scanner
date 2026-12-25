@@ -37,8 +37,18 @@ The About metadata declares RimWorld 1.6 and 1.7 support. Save Our Ship 2 is an 
 
 Original/reference Workshop item: https://steamcommunity.com/sharedfiles/filedetails/?id=3521567840
 
+[저작권 및 라이선스]
+저작권자: Copyright (C) 2026 Lilly
+라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
+라이선스 전문: https://github.com/RimWorldLilly/Electromagnetic-Pulse-Scanner/blob/main/LICENSE
+
+[Copyright &amp; License]
+Copyright holder: Copyright (C) 2026 Lilly
+License: GNU General Public License v3.0 only (GPL-3.0-only)
+Full license text: https://github.com/RimWorldLilly/Electromagnetic-Pulse-Scanner/blob/main/LICENSE
+
 More details &amp; source code: https://github.com/RimWorldLilly/Electromagnetic-Pulse-Scanner#readme</description>
   <supportedVersions><li>1.6</li><li>1.7</li></supportedVersions>
   <loadAfter><li>kentington.saveourship2</li></loadAfter>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.30</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.31</modVersion>
 </ModMetaData>
