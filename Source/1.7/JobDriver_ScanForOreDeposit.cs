@@ -29,12 +29,12 @@ namespace ElectromagneticPulseGenerator
             {
                 Pawn actor = scan.actor;
                 // Small manning bonus: +1 extra per tick (on top of comp's +1)
-                ScannerComp?.AddProgress(1);
-                actor.skills?.Learn(SkillDefOf.Intellectual, 0.11f);
-                PawnUtility.GainComfortFromCellIfPossible(actor, 1, false);
+                ScannerComp?.AddProgress(EPGMod.Settings.manualScanProgressPerWorkTick);
+                actor.skills?.Learn(SkillDefOf.Intellectual, EPGMod.Settings.intellectualExperiencePerWorkTick);
+                PawnUtility.GainComfortFromCellIfPossible(actor, EPGMod.Settings.comfortGainPerWorkTick, false);
             };
             scan.defaultCompleteMode = ToilCompleteMode.Delay;
-            scan.defaultDuration = 4000; // Same as vanilla research
+            scan.defaultDuration = EPGMod.Settings.manualScanDurationTicks;
             scan.FailOnCannotTouch(TargetIndex.A, PathEndMode.InteractionCell);
             scan.activeSkill = () => SkillDefOf.Intellectual;
             scan.WithProgressBar(TargetIndex.A, () => ScannerComp != null ? ScannerComp.GetScanProgress() : 0f);
