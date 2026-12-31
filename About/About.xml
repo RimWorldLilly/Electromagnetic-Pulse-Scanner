@@ -12,7 +12,8 @@
 • 전자기 펄스 스캐너: 전력을 사용하는 건물입니다. 정착민이 직접 조작하거나 전력이 공급되는 동안 자동으로 스캔합니다. 진행률 Gizmo로 스캔 진행을 확인할 수 있습니다.
 • 광맥 탐지: 탐색 결과를 지도에 공개하고 광맥 위치를 확인할 수 있습니다. 설정에 따라 발견 메시지를 표시하거나 끌 수 있습니다.
 • 자동 채굴 지정: 발견된 광맥의 채굴 가능한 자원 암석에 Mine 지정을 추가합니다. 광맥까지 통로가 필요한 경우 기존 채굴 지정 통로를 우선 고려하고, 새로 채굴해야 하는 암석 수가 적은 직선 경로를 선택합니다.
-• 탐색 주기 설정: 평균 발견 간격과 발견 보장 최대 시간을 각각 슬라이더 또는 틱 숫자로 입력할 수 있습니다.
+• 탐색 주기 설정: 평균 발견 간격과 발견 보장 최대 시간을 각각 슬라이더 또는 틱 숫자로 입력할 수 있습니다. 전체 맵 재탐색 간격과 자동 스캔 갱신 간격도 조정할 수 있습니다.
+• 수동 조작 설정: 정착민이 직접 스캔할 때의 진행량, 작업 지속 시간, 지능 경험치 및 편안함 증가량을 조정할 수 있습니다.
   - 최소 60틱(1초), 최대 600,000틱(게임 시간 10일).
   - 평균 발견 간격 기본값은 0.5일입니다.
   - 최대 보장 스캔 시간 기본값은 45,000틱(게임 시간 18시간)입니다.
@@ -30,7 +31,8 @@ Adds an Electromagnetic Pulse Scanner building that discovers hidden ore deposit
 • Powered scanner building with a scan-progress gizmo. It can be operated by a colonist or progress automatically while powered.
 • Ore discovery reveals hidden deposits on the map. Discovery messages can be enabled or disabled in settings.
 • Auto-mine designation marks mineable resource rocks in the revealed deposit. When access is needed, the route planner considers existing mining designations and chooses a straight route requiring the fewest additional mineable cells.
-• Configurable mean time between finds and maximum guaranteed scan time. Both values can be changed with a slider or direct tick input from 60 ticks (1 second) to 600,000 ticks (10 in-game days). Defaults are 0.5 days for the mean interval and 45,000 ticks (18 in-game hours) for the maximum scan time.
+• Configurable mean time between finds and maximum guaranteed scan time. Both values can be changed with a slider or direct tick input from 60 ticks (1 second) to 600,000 ticks (10 in-game days). The full-map rescan interval and automatic scan update interval are configurable as well.
+• Manual operation settings let you adjust scan progress per work tick, job duration, Intellectual experience, and comfort gain. Defaults are 0.5 days for the mean interval and 45,000 ticks (18 in-game hours) for the maximum scan time.
 • Optional Save Our Ship 2 support adds a passive scanner upgrade for shuttles, with a separate auto-mine option.
 
 The About metadata declares RimWorld 1.6 and 1.7 support. Save Our Ship 2 is an optional integration rather than a required dependency. Scanner timing and discovery-message settings are saved in Mod Settings.
@@ -50,5 +52,5 @@ Full license text: https://github.com/RimWorldLilly/Electromagnetic-Pulse-Scanne
 More details &amp; source code: https://github.com/RimWorldLilly/Electromagnetic-Pulse-Scanner#readme</description>
   <supportedVersions><li>1.6</li><li>1.7</li></supportedVersions>
   <loadAfter><li>kentington.saveourship2</li></loadAfter>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.31</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.39</modVersion>
 </ModMetaData>
