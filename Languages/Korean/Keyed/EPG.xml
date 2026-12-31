@@ -9,4 +9,11 @@
   <EPG_ShowDiscoveryMessagesTooltip>활성화하면 스캐너가 새 광맥을 발견할 때마다 알림을 표시합니다. 비활성화하면 전력 스캐너와 Save Our Ship 2 수동 스캐너의 발견 알림을 숨깁니다. 스캔이나 채굴 동작에는 영향을 주지 않습니다.</EPG_ShowDiscoveryMessagesTooltip>
   <EPG_TimeSeconds>{0:0.##}초 ({1}틱)</EPG_TimeSeconds>
   <EPG_TimeDays>{0:0.##}일 ({1}틱)</EPG_TimeDays>
+  <EPG_RescanIntervalLabel>전체 맵 광맥 재탐색 간격: {0}틱</EPG_RescanIntervalLabel>
+  <EPG_ScanPollIntervalLabel>자동 스캔 진행 갱신 간격: {0}틱</EPG_ScanPollIntervalLabel>
+  <EPG_ManualScanSection>수동 조작 설정</EPG_ManualScanSection>
+  <EPG_ManualScanProgressLabel>작업 틱당 수동 스캔 진행량: {0}</EPG_ManualScanProgressLabel>
+  <EPG_ManualScanDurationLabel>수동 스캔 작업 지속 시간: {0}틱</EPG_ManualScanDurationLabel>
+  <EPG_IntellectualExperienceLabel>작업 틱당 지능 경험치: {0}</EPG_IntellectualExperienceLabel>
+  <EPG_ComfortGainLabel>작업 틱당 편안함 증가량: {0}</EPG_ComfortGainLabel>
 </LanguageData>
