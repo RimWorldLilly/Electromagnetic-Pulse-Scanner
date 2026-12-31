@@ -8,12 +8,10 @@ namespace ElectromagneticPulseGenerator
 {
     public class CompEPGScanner : ThingComp
     {
-        private const int TickInterval = 250;
-
         public CompProperties_EPGScanner Props => (CompProperties_EPGScanner)props;
         public int MaxScanTimeTicks => EPGMod.Settings.maxScanTimeTicks;
         private int EffectiveTickInterval => Mathf.Min(
-            TickInterval,
+            EPGMod.Settings.scanPollIntervalTicks,
             Mathf.Min(MaxScanTimeTicks, EPGMod.Settings.MeanTimeBetweenFindsTicks));
         private int scanTicks = 0;
         private Building_ElectromagneticPulseGenerator EPG => parent as Building_ElectromagneticPulseGenerator;
@@ -48,8 +46,8 @@ namespace ElectromagneticPulseGenerator
         {
             scanTicks += amount;
             // MTB logic: chance to find each call
-            float mtb = EPGMod.Settings.meanTimeBetweenFindsDays * 60000f; // convert days to ticks
-            if (Rand.MTBEventOccurs(mtb, 60000f, amount) || scanTicks >= MaxScanTimeTicks)
+            float mtb = EPGMod.Settings.meanTimeBetweenFindsDays * EPGSettings.TicksPerDay;
+            if (Rand.MTBEventOccurs(mtb, EPGSettings.TicksPerDay, amount) || scanTicks >= MaxScanTimeTicks)
             {
                 scanTicks = 0;
                 EPG?.RevealRandomOreDeposit(EPG.Map);
@@ -65,7 +63,7 @@ namespace ElectromagneticPulseGenerator
             }
             float progress = Mathf.Clamp01((float)scanTicks / MaxScanTimeTicks);
             int remainingTicks = Mathf.Max(MaxScanTimeTicks - scanTicks, 0);
-            float remainingDays = remainingTicks / 60000f;
+            float remainingDays = remainingTicks / (float)EPGSettings.TicksPerDay;
             return $"Next guaranteed find: {progress:P0} ({remainingDays:0.0} days)";
         }
     }
