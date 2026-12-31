@@ -127,7 +127,7 @@ namespace ElectromagneticPulseGenerator
             incrementalScanDeposits.Clear();
             incrementalScanVisited.Clear();
             scanIndex = 0;
-            if (scanned && scanCooldown <= 0) scanCooldown = 5000;
+            if (scanned && scanCooldown <= 0) scanCooldown = EPGMod.Settings.rescanIntervalTicks;
         }
 
         protected override void Tick()
@@ -188,7 +188,7 @@ namespace ElectromagneticPulseGenerator
             {
                 MergeIncrementalScanResults(map);
                 scanIndex = 0;
-                scanCooldown = 5000;
+                scanCooldown = EPGMod.Settings.rescanIntervalTicks;
                 incrementalScanDeposits.Clear();
                 incrementalScanVisited.Clear();
             }
@@ -250,7 +250,7 @@ namespace ElectromagneticPulseGenerator
                     }
                 }
             }
-            scanCooldown = 5000;
+            scanCooldown = EPGMod.Settings.rescanIntervalTicks;
         }
 
         private bool IsOre(ThingDef def)
