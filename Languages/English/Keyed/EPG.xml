@@ -9,4 +9,11 @@
   <EPG_ShowDiscoveryMessagesTooltip>When enabled, show a notification each time a scanner discovers a new ore deposit. Disable this to hide discovery notifications from both the powered scanner and the Save Our Ship 2 passive scanner. This does not affect scanning or mining.</EPG_ShowDiscoveryMessagesTooltip>
   <EPG_TimeSeconds>{0:0.##} seconds ({1} ticks)</EPG_TimeSeconds>
   <EPG_TimeDays>{0:0.##} days ({1} ticks)</EPG_TimeDays>
+  <EPG_RescanIntervalLabel>Full map rescan interval: {0} ticks</EPG_RescanIntervalLabel>
+  <EPG_ScanPollIntervalLabel>Automatic scan update interval: {0} ticks</EPG_ScanPollIntervalLabel>
+  <EPG_ManualScanSection>Manual operation settings</EPG_ManualScanSection>
+  <EPG_ManualScanProgressLabel>Manual scan progress per work tick: {0}</EPG_ManualScanProgressLabel>
+  <EPG_ManualScanDurationLabel>Manual scanning job duration: {0} ticks</EPG_ManualScanDurationLabel>
+  <EPG_IntellectualExperienceLabel>Intellectual experience per work tick: {0}</EPG_IntellectualExperienceLabel>
+  <EPG_ComfortGainLabel>Comfort gain per work tick: {0}</EPG_ComfortGainLabel>
 </LanguageData>
